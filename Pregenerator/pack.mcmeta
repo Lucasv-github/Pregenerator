@@ -4,21 +4,21 @@
     "pack_format": 15,
     "supported_formats": [
       15,
-      101.1
+      107.1
     ],
     "min_format": 15,
-    "max_format": 101.1
+    "max_format": 107.1
   },
   "overlays": {
     "entries": [
       {
         "directory": "1_21_5",
         "formats": {
-          "max_inclusive": 94.1,
+          "max_inclusive": 107.1,
           "min_inclusive": 71
         },
        "min_format": 71,
-        "max_format": 94.1
+        "max_format": 107.1
       }
     ]
   }
